@@ -1,5 +1,3 @@
-## Installation
-
 To install the framework, you need to clone the repository.
 
 ```bash
