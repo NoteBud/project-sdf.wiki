@@ -13,10 +13,10 @@ Get up and running with SDF:
 
 Explore the built-in helpers:
 
-- [Global](./helpers/global)
-- [Provider](./helpers/provider)
-- [String](./helpers/string)
-- [Encryption](./helpers/encryption)
+- [Global](./helpers#global)
+- [Provider](./helpers#provider)
+- [String](./helpers#string)
+- [Encryption](./helpers#encryption)
 
 ## Libraries
 
