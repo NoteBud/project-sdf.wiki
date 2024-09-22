@@ -22,11 +22,11 @@ Explore the built-in helpers:
 
 Explore the built-in libraries:
 
-- [File]()
-- [Flash Messages](./libraries/flash.md)
-- [Logging](./libraries/logger.md)
-- [Email](./libraries/mailer.md)
-- [Session Management](./libraries/session.md)
+- [File](./libraries#file)
+- [Flash Messages](./libraries#flash)
+- [Logging](./libraries#logger)
+- [Email](./libraries#mailer)
+- [Session Management](./libraries#session)
 
 ---
 
