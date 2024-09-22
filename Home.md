@@ -6,9 +6,8 @@
 
 Get up and running with SDF:
 
-1. [Installation Guide](./installation.md)
-2. [Your First SDF Application](./quickstart/first-app.md)
-3. [Configuration Basics](./configuration/basics.md)
+1. [Installation Guide](./installation)
+2. [Configuration Basics](./configuration)
 
 ## Helpers
 
